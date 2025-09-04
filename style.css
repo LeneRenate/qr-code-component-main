@@ -1,0 +1,91 @@
+/* 
+    Color Codes
+    Slate-900: #1F314F
+    Slate-500: #68778D
+    Slate-300: #D5E1EF
+    White: #fff
+    */
+
+/* 
+    Text Preset 1
+    Outfit Bold | 700
+    22px | 120% Line Height | 0px Letter Spacing
+    Text Preset 2
+    Outfit Regular | 400
+    15px | 140% Line Height | 0.2px Letter Spacing
+    */
+
+/* 
+    - Mobile: 375px
+    - Desktop: 1440px
+ */
+
+body {
+  text-align: center;
+  font-family: outfit;
+  background-color: #d5e1ef;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#main {
+  box-sizing: border-box;
+  margin: auto;
+  background-color: white;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-around;
+  gap: 4px;
+  padding: 16px 16px 24px;
+  border-radius: 20px;
+  box-shadow: 0 25px 25px 0 rgba(0, 0, 0, 0.05);
+}
+
+img {
+  width: 288px;
+  border-radius: 10px;
+}
+
+p {
+  box-sizing: border-box;
+  display: flex;
+  padding: 0 16px;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  align-self: stretch;
+}
+
+#bold {
+  font: 700 22px/120% outfit;
+  color: #1f314f;
+}
+
+#regular {
+  font: 400 15px/140% outfit;
+  color: #68778d;
+  letter-spacing: 0.2px;
+}
+
+.attribution {
+  font-size: 11px;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+@media screen and (max-width: 380px) {
+  body {
+    height: 812px;
+  }
+}
+
+@media screen and (min-width: 400px) {
+  body {
+    height: 960px;
+  }
+}
